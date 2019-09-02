@@ -1,0 +1,1 @@
+Welcome to the `git-crash-course` wiki!
